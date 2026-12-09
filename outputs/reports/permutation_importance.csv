@@ -1,0 +1,13 @@
+feature,mean,std
+ph,0.1241,0.0055
+Sulfate,0.1073,0.0043
+Hardness,0.0677,0.0022
+Solids,0.0535,0.0036
+Chloramines,0.0494,0.0031
+Turbidity,0.0341,0.0017
+Conductivity,0.0288,0.0011
+Organic_carbon,0.0233,0.0015
+Trihalomethanes,0.0197,0.001
+ph_isna,0.0013,0.0002
+Sulfate_isna,0.0009,0.0001
+Trihalomethanes_isna,0.0004,0.0001

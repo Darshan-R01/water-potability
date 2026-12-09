@@ -1,0 +1,22 @@
+{
+  "dataset_rows": 3276,
+  "train_rows": 2620,
+  "test_rows": 656,
+  "selected_variant": "standard",
+  "oof_roc_auc": 0.6732,
+  "oof_pr_auc": 0.5821,
+  "test_roc_auc": 0.6357,
+  "test_pr_auc": 0.5797,
+  "test_threshold_0_50": {
+    "accuracy": 0.6494,
+    "class1_precision": 0.5802,
+    "class1_recall": 0.3672,
+    "class1_f1": 0.4498
+  },
+  "test_threshold_0_20": {
+    "accuracy": 0.4878,
+    "class1_precision": 0.4184,
+    "class1_recall": 0.8008,
+    "class1_f1": 0.5496
+  }
+}
